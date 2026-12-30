@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a0f2e" />
+    <title>Beat Crew — HTML Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="top-bar">
+        <div class="logo" aria-hidden="true">
+          <span class="logo-ring"></span>
+          <span class="logo-core">BC</span>
+        </div>
+        <div class="top-bar__titles">
+          <h1>Beat Crew</h1>
+          <p class="subtitle">Перетащи иконку на персонажа · потяни вниз, чтобы убрать</p>
+        </div>
+        <div class="top-bar__actions">
+          <button type="button" class="btn btn--ghost" id="btn-random" title="Случайный микс">
+            <span aria-hidden="true">🎲</span> Random
+          </button>
+          <button type="button" class="btn btn--ghost" id="btn-clear" title="Очистить всех">
+            Clear
+          </button>
+          <button type="button" class="btn btn--primary" id="btn-play" aria-pressed="false">
+            Play
+          </button>
+        </div>
+      </header>
+
+      <main class="stage-wrap">
+        <div class="stage-glow" aria-hidden="true"></div>
+        <ul class="crew" id="crew" role="list"></ul>
+        <div class="rec-indicator" id="rec-indicator" hidden>
+          <span class="rec-dot"></span> Live
+        </div>
+      </main>
+
+      <section class="palette-wrap" aria-label="Звуки">
+        <div class="palette-tabs" role="tablist" id="palette-tabs"></div>
+        <div class="palette-scroll">
+          <ul class="palette" id="palette" role="list"></ul>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <label class="volume">
+          <span>Громкость</span>
+          <input type="range" id="volume" min="0" max="1" step="0.01" value="0.85" />
+        </label>
+        <p class="hint" id="status-hint">Нажми Play, чтобы начать</p>
+      </footer>
+    </div>
+
+    <div id="splash" class="splash">
+      <div class="splash__card">
+        <h2>Beat Crew Studio</h2>
+        <p>Синтез в браузере, без скачивания. Лучше в наушниках.</p>
+        <button type="button" class="btn btn--primary btn--large" id="btn-start">Включить звук</button>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
